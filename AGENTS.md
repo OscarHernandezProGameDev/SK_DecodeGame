@@ -57,6 +57,19 @@ Todavía no hay pruebas automáticas ni linter. Cuando haya pruebas con el Autom
 - `.gitignore` excluye los `.png` y `.tga` dentro de `SourceArt/`: las texturas que deban versionarse tienen que ir en otra carpeta.
 - Al abrir el proyecto, el editor añade a `Config/DefaultEngine.ini` una sección `AndroidFileServerRuntimeSettings` con un `SecurityToken`. No subas esa sección. Revisa el diff de ese archivo antes de cada commit.
 
+## Dirección creativa
+
+Si el título o el primer mensaje de un chat empieza por «Dirección creativa» (con o sin tilde, en mayúsculas o minúsculas), guarda ese chat en `Docs/DireccionCreativa/`. Así Claude y Codex comparten el mismo historial.
+
+- Al empezar, lee los archivos de esa carpeta que traten el mismo tema.
+- Usa un archivo Markdown por chat, llamado `AAAA-MM-DD-tema.md`. Crea la carpeta si no existe.
+- Incluye la fecha, el agente (Claude o Codex), un resumen con las decisiones tomadas y las cuestiones abiertas, y después la conversación en orden: los mensajes del usuario literales y las respuestas del agente, sin las llamadas a herramientas.
+- Actualiza el archivo en cada turno, antes de terminar la respuesta. No lo dejes para el final del chat.
+- Si una decisión sustituye a otra anterior, indícalo en el archivo nuevo con un enlace al antiguo. No borres el historial.
+- No guardes contraseñas, claves ni datos personales.
+
+En cualquier otro chat, consulta esa carpeta antes de trabajar en algo que afecte a la historia, la ambientación, el estilo visual, el sonido o los personajes.
+
 ## Sincronización de instrucciones
 
 Mantén `AGENTS.md` y `CLAUDE.md` idénticos. Si modificas uno, aplica el mismo cambio al otro en la misma tarea. Antes de terminar, comprueba que ambos archivos tienen el mismo contenido.
